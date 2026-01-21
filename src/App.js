@@ -1,5 +1,5 @@
 import React from 'react';
-import './App.css'; // Important : ça importe le design qu'on vient de faire
+import './App.css'; // Important : ça importe le design 
 
 function App() {
   return (
