@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/cyber-pme/static/css/main.3a932c52.css",
+    "main.js": "/cyber-pme/static/js/main.df617786.js",
+    "static/js/453.70131e29.chunk.js": "/cyber-pme/static/js/453.70131e29.chunk.js",
+    "index.html": "/cyber-pme/index.html",
+    "main.3a932c52.css.map": "/cyber-pme/static/css/main.3a932c52.css.map",
+    "main.df617786.js.map": "/cyber-pme/static/js/main.df617786.js.map",
+    "453.70131e29.chunk.js.map": "/cyber-pme/static/js/453.70131e29.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3a932c52.css",
+    "static/js/main.df617786.js"
+  ]
+}
